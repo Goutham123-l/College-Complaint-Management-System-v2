@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+cms.db
+uploads/
+.env
+venv/
+.venv/
